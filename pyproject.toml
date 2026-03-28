@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aadscl"
+version = "1.0.0"
+description = "Self-Supervised Acoustic Anomaly Detection via Contrastive Learning (ICASSP 2022)"
+readme = "README.md"
+license = {text = "CC-BY-NC-SA-3.0"}
+requires-python = ">=3.8"
+authors = [
+    {name = "Hadi Hojjati"},
+    {name = "Narges Armanfard"},
+]
+keywords = ["anomaly-detection", "contrastive-learning", "acoustic", "self-supervised", "deep-learning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "torch>=2.0",
+    "torchaudio>=2.0",
+    "librosa>=0.10",
+    "pytorch-metric-learning>=2.0",
+    "scikit-learn>=1.0",
+    "scipy>=1.7",
+    "numpy>=1.21",
+]
+
+[project.scripts]
+aadscl = "aadscl.main:main"
+
+[project.urls]
+Paper = "https://ieeexplore.ieee.org/document/9746207"
+Repository = "https://github.com/hhojjati/AADSCL"
+
+[tool.setuptools.packages.find]
+include = ["aadscl*"]
