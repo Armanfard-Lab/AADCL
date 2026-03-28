@@ -6,7 +6,7 @@
 
 PyTorch implementation of **"Self-Supervised Acoustic Anomaly Detection via Contrastive Learning"** (ICASSP 2022).
 
-![AADSCL framework](https://github.com/Armanfard-Lab/AADCL/tree/main/assets)
+![AADSCL framework](assets/AADSCL.webp)
 
 ## Abstract
 
